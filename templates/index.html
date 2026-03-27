@@ -1,0 +1,67 @@
+  <!DOCTYPE html>
+<html>
+<head>
+    <title>PlaceTrack</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>PlaceTrack - Placement Tracker</h1>
+
+    <!-- LOGIN -->
+    <div class="card" id="login-box">
+        <h2>Login</h2>
+        <input type="email" id="login-email" placeholder="Enter Email">
+        <input type="password" id="login-password" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- REGISTER -->
+<div class="card">
+    <h2>Register</h2>
+
+    <input type="text" id="register-name" placeholder="Full Name">
+    <input type="email" id="register-email" placeholder="Email">
+    <input type="password" id="register-password" placeholder="Password">
+
+    <!-- Role Selection -->
+    <select id="register-role">
+        <option value="student">Student</option>
+        <option value="admin">Admin</option>
+        <option value="alumni">Alumni</option>
+    </select>
+
+    <button onclick="register()">Register</button>
+</div>
+    <!-- DASHBOARD -->
+    <div class="card" id="dashboard" style="display:none;">
+        <h2>Dashboard</h2>
+
+        <button onclick="loadCompanies()">View Companies</button>
+        <button onclick="loadApplications()">My Applications</button>
+   <div id="admin-panel" style="display:none;">
+        <h3>Add Company</h3>
+
+        <input type="text" id="company-name" placeholder="Company Name">
+        <input type="text" id="company-role" placeholder="Role">
+        <input type="text" id="company-package" placeholder="Package">
+        <input type="date" id="company-deadline">
+        <input type="number" id="company-slots" placeholder="Slots">
+
+        <button onclick="addCompany()">Add Company</button>
+    </div>
+
+    <div id="companies-list"></div>
+    <div id="applications-list"></div>
+</div>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
